@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!-- 라이브러리 로드 (Tailwind CSS, Chart.js, 폰트) -->
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+    <!-- Hero Section -->
+    <header class="bg-gradient-to-r from-blue-600 to-teal-500 text-white p-12 text-center shadow-lg mb-8">
+        <h1 class="text-4xl md:text-6xl font-black mb-4 tracking-tight">규슈 3박 4일</h1>
+        <h2 class="text-2xl md:text-3xl font-bold bg-white text-blue-600 inline-block px-4 py-2 rounded-full mb-4">프리미엄 소도시 여행 플랜</h2>
+        <p class="text-lg md:text-xl font-light opacity-90">후쿠오카 · 가고시마 · 나가사키 | 클릭하여 예약 및 지도 확인</p>
+    </header>
+
+    <main class="container mx-auto px-4 max-w-6xl">
+
+        <!-- Intro Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-blue-500 transform hover:-translate-y-1 transition duration-300">
+                <div class="text-4xl mb-2">🚅</div>
+                <h3 class="text-xl font-bold mb-2">쾌적한 이동</h3>
+                <p class="text-gray-600 mb-4">신칸센 전규슈 레일패스를 활용하여 이동 시간을 최소화합니다.</p>
+                <a href="https://www.jrkyushu.co.jp/english/railpass/mobile/" target="_blank" class="text-blue-600 font-bold hover:underline">👉 JR 패스 공식 예약 (영문)</a>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-amber-500 transform hover:-translate-y-1 transition duration-300">
+                <div class="text-4xl mb-2">🍱</div>
+                <h3 class="text-xl font-bold mb-2">미식 투어</h3>
+                <p class="text-gray-600">하카타 라멘, 가고시마 흑돼지, 나가사키 짬뽕을 정복합니다.</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-teal-500 transform hover:-translate-y-1 transition duration-300">
+                <div class="text-4xl mb-2">♨️</div>
+                <h3 class="text-xl font-bold mb-2">힐링 온천</h3>
+                <p class="text-gray-600">평점 9.0 이상의 엄선된 온천 호텔에서 휴식을 취합니다.</p>
+            </div>
+        </section>
+
+        <!-- Section 1: Hotel Analysis with Links -->
+        <section class="mb-16">
+            <div class="bg-white rounded-2xl shadow-lg p-8">
+                <div class="border-l-8 border-blue-600 pl-4 mb-6">
+                    <h2 class="text-3xl font-bold text-gray-800">엄선된 숙소 & 예약</h2>
+                    <p class="text-gray-500 mt-1">지도 아이콘(📍)과 예약 링크(🔗)를 클릭하여 바로 확인하세요.</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+                    <div>
+                         <h3 class="text-xl font-bold mb-4 text-blue-700">🏆 도시별 추천 호텔 Top 3</h3>
+                         <ul class="space-y-4">
+                            <!-- Fukuoka -->
+                            <li class="bg-blue-50 p-4 rounded-lg">
+                                <div class="flex justify-between items-center mb-1">
+                                    <span class="font-bold text-lg">미야코 호텔 하카타</span>
+                                    <span class="bg-blue-600 text-white text-xs px-2 py-1 rounded">평점 9.4</span>
+                                </div>
+                                <div class="text-sm text-gray-600 flex gap-3">
+                                    <a href="https://www.google.com/maps/search/?api=1&query=Miyako+Hotel+Hakata" target="_blank" class="flex items-center hover:text-blue-600">📍 구글 지도</a>
+                                    <a href="https://www.google.com/travel/hotels?q=Miyako+Hotel+Hakata" target="_blank" class="flex items-center hover:text-blue-600 font-bold">🔗 최저가 예약 검색</a>
+                                </div>
+                            </li>
+                            <!-- Kagoshima -->
+                            <li class="bg-amber-50 p-4 rounded-lg">
+                                <div class="flex justify-between items-center mb-1">
+                                    <span class="font-bold text-lg">시로야마 호텔 가고시마</span>
+                                    <span class="bg-amber-600 text-white text-xs px-2 py-1 rounded">평점 9.3</span>
+                                </div>
+                                <div class="text-sm text-gray-600 flex gap-3">
+                                    <a href="https://www.google.com/maps/search/?api=1&query=Shiroyama+Hotel+Kagoshima" target="_blank" class="flex items-center hover:text-amber-600">📍 구글 지도</a>
+                                    <a href="https://www.google.com/travel/hotels?q=Shiroyama+Hotel+Kagoshima" target="_blank" class="flex items-center hover:text-amber-600 font-bold">🔗 최저가 예약 검색</a>
+                                </div>
+                            </li>
+                            <!-- Nagasaki -->
+                            <li class="bg-teal-50 p-4 rounded-lg">
+                                <div class="flex justify-between items-center mb-1">
+                                    <span class="font-bold text-lg">힐튼 나가사키</span>
+                                    <span class="bg-teal-600 text-white text-xs px-2 py-1 rounded">평점 9.2</span>
+                                </div>
+                                <div class="text-sm text-gray-600 flex gap-3">
+                                    <a href="https://www.google.com/maps/search/?api=1&query=Hilton+Nagasaki" target="_blank" class="flex items-center hover:text-teal-600">📍 구글 지도</a>
+                                    <a href="https://www.google.com/travel/hotels?q=Hilton+Nagasaki" target="_blank" class="flex items-center hover:text-teal-600 font-bold">🔗 최저가 예약 검색</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 rounded-xl p-4">
+                        <div class="chart-container">
+                            <canvas id="hotelChart"></canvas>
+                        </div>
+                        <p class="text-center text-xs text-gray-500 mt-2">* 차트는 상위 6개 호텔의 평점 비교입니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Time Efficiency Analysis -->
+        <section class="mb-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Travel Times -->
+                <div class="bg-white rounded-2xl shadow-lg p-8">
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800 border-b-2 border-teal-500 inline-block pb-1">도시 간 이동 소요 시간</h3>
+                    <p class="text-gray-600 mb-6">가장 효율적인 신칸센 동선입니다.</p>
+                    
+                    <div class="chart-container">
+                        <canvas id="travelTimeChart"></canvas>
+                    </div>
+                    <div class="mt-4 bg-teal-50 p-4 rounded-lg text-sm text-teal-800">
+                        <strong>💡 이동 상세:</strong><br>
+                        1. 나가사키 ➔ 하카타: 1시간 30분 (환승 1회)<br>
+                        2. 하카타 ➔ 가고시마: 1시간 36분 (직통)<br>
+                        3. 가고시마 ➔ 나가사키: 3시간 (환승 1회)
+                    </div>
+                </div>
+
+                <!-- Daily Balance -->
+                <div class="bg-white rounded-2xl shadow-lg p-8">
+                    <h3 class="text-2xl font-bold mb-4 text-gray-800 border-b-2 border-amber-500 inline-block pb-1">일별 시간 밸런스</h3>
+                    <p class="text-gray-600 mb-6">이동, 관광, 미식의 균형.</p>
+                    
+                    <div class="chart-container">
+                        <canvas id="dailyBalanceChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Detailed Itinerary with Links -->
+        <section class="mb-16">
+            <div class="bg-gradient-to-br from-gray-900 to-blue-900 rounded-3xl shadow-2xl p-8 md:p-12 text-white">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">📅 상세 여행 일정표</h2>
+                    <p class="text-blue-200">각 항목의 📍(지도), 🔗(예약) 버튼을 활용하세요.</p>
+                </div>
+
+                <div class="relative">
+                    <div class="timeline-line hidden md:block"></div>
+
+                    <!-- Day 1 -->
+                    <div class="relative z-10 mb-12 w-full md:w-1/2 md:ml-auto md:pl-8 timeline-content">
+                        <div class="bg-white text-gray-800 p-6 rounded-xl shadow-xl border-l-8 border-blue-500 relative">
+                            <div class="absolute -left-3 top-6 bg-blue-500 text-white font-bold rounded-full w-8 h-8 flex items-center justify-center border-4 border-white md:hidden">1</div>
+                            <div class="absolute -left-12 top-6 bg-blue-500 text-white font-bold rounded-full w-10 h-10 items-center justify-center border-4 border-gray-900 hidden md:flex">1</div>
+                            
+                            <h3 class="text-2xl font-bold text-blue-600 mb-2">1월 24일 (토): 나가사키 ➔ 후쿠오카</h3>
+                            <p class="text-sm font-semibold text-gray-400 mb-4 border-b pb-2">도시의 활기와 쇼핑</p>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-start bg-blue-50 p-3 rounded-lg">
+                                    <span class="text-2xl mr-3">🚅</span>
+                                    <div class="w-full">
+                                        <div class="flex justify-between">
+                                            <span class="font-bold text-sm text-blue-800">10:43 - 12:14</span>
+                                            <a href="https://kyushurailpass.jrkyushu.co.jp/reserve/TopPage" target="_blank" class="text-xs bg-blue-600 text-white px-2 py-1 rounded hover:bg-blue-700">🔗 기차 예약(패스소지자)</a>
+                                        </div>
+                                        <p class="font-bold">이동: 나가사키 ➔ 하카타</p>
+                                        <p class="text-xs text-gray-600 mt-1">
+                                            💡 <strong>방법:</strong> 나가사키역(니시큐슈 신칸센) ➔ <span class="text-red-500">다케오온센역(맞은편 환승)</span> ➔ 릴레이 카모메 탑승<br>
+                                            🎟️ <strong>필요:</strong> JR 패스 + 지정석권(미리 발권)
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start">
+                                    <span class="text-xl mr-3">🍜</span>
+                                    <div>
+                                        <span class="font-bold block text-sm text-gray-500">12:30 - 13:30</span>
+                                        <p><strong>점심:</strong> 하카타 멘카이도 (라멘 거리)</p>
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Hakata+Menkaido" target="_blank" class="text-sm text-blue-500 hover:underline">📍 구글 지도</a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start">
+                                    <span class="text-xl mr-3">🏯</span>
+                                    <div>
+                                        <span class="font-bold block text-sm text-gray-500">14:00 - 18:00</span>
+                                        <p><strong>관광:</strong> 오호리 공원 & 텐진 쇼핑</p>
+                                        <div class="flex gap-2 text-sm text-blue-500">
+                                            <a href="https://www.google.com/maps/search/?api=1&query=Ohori+Park" target="_blank" class="hover:underline">📍 오호리 공원</a> | 
+                                            <a href="https://www.google.com/maps/search/?api=1&query=Tenjin+Underground+Shopping+Center" target="_blank" class="hover:underline">📍 텐진 지하상가</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start bg-yellow-50 p-3 rounded-lg">
+                                    <span class="text-xl mr-3">🥘</span>
+                                    <div>
+                                        <span class="font-bold block text-sm text-gray-500">18:00 - 21:00</span>
+                                        <p><strong>저녁:</strong> 모츠나베 오오야마 (곱창전골)</p>
+                                        <div class="flex gap-2 text-sm mt-1">
+                                            <a href="https://www.google.com/maps/search/?api=1&query=Motsunabe+Oyama+Hakata" target="_blank" class="text-blue-500 hover:underline">📍 구글 지도</a>
+                                            <a href="https://www.google.com/search?q=Motsunabe+Oyama+reservation" target="_blank" class="text-amber-600 font-bold hover:underline">🔗 예약 하기</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 2 -->
+                    <div class="relative z-10 mb-12 w-full md:w-1/2 md:pr-8 timeline-content md:ml-0 md:mr-auto md:text-right">
+                        <div class="bg-white text-gray-800 p-6 rounded-xl shadow-xl border-r-8 md:border-r-8 md:border-l-0 border-l-8 border-teal-500 relative">
+                            <div class="absolute -left-3 top-6 bg-teal-500 text-white font-bold rounded-full w-8 h-8 flex items-center justify-center border-4 border-white md:hidden">2</div>
+                            <div class="absolute -right-12 top-6 bg-teal-500 text-white font-bold rounded-full w-10 h-10 items-center justify-center border-4 border-gray-900 hidden md:flex">2</div>
+                            
+                            <h3 class="text-2xl font-bold text-teal-600 mb-2">1월 25일 (일): 후쿠오카 ➔ 가고시마</h3>
+                            <p class="text-sm font-semibold text-gray-400 mb-4 border-b pb-2">활화산과 흑돼지의 고장</p>
+                            
+                            <div class="space-y-4 md:flex md:flex-col md:items-end">
+                                <div class="flex items-start md:flex-row-reverse bg-teal-50 p-3 rounded-lg w-full">
+                                    <span class="text-2xl mr-3 md:mr-0 md:ml-3">🚅</span>
+                                    <div class="w-full text-left md:text-right">
+                                        <div class="flex justify-between md:flex-row-reverse">
+                                            <span class="font-bold text-sm text-teal-800">09:21 - 10:57</span>
+                                            <a href="https://kyushurailpass.jrkyushu.co.jp/reserve/TopPage" target="_blank" class="text-xs bg-teal-600 text-white px-2 py-1 rounded hover:bg-teal-700">🔗 기차 예약(패스소지자)</a>
+                                        </div>
+                                        <p class="font-bold">이동: 하카타 ➔ 가고시마중앙</p>
+                                        <p class="text-xs text-gray-600 mt-1">
+                                            💡 <strong>방법:</strong> 큐슈 신칸센(미즈호/사쿠라) 탑승. 에키벤(도시락) 필수!<br>
+                                            🎟️ <strong>필요:</strong> JR 패스 + 지정석권
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start md:flex-row-reverse">
+                                    <span class="text-xl mr-3 md:mr-0 md:ml-3">🌋</span>
+                                    <div class="text-left md:text-right">
+                                        <span class="font-bold block text-sm text-gray-500">11:30 - 15:30</span>
+                                        <p><strong>관광:</strong> 사쿠라지마 페리 & 아일랜드 뷰 버스</p>
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Sakurajima+Ferry+Terminal" target="_blank" class="text-sm text-blue-500 hover:underline">📍 페리 터미널 지도</a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start md:flex-row-reverse bg-yellow-50 p-3 rounded-lg w-full">
+                                    <span class="text-xl mr-3 md:mr-0 md:ml-3">🥓</span>
+                                    <div class="w-full text-left md:text-right">
+                                        <span class="font-bold block text-sm text-gray-500">18:00 - 19:30</span>
+                                        <p><strong>저녁:</strong> 흑돼지 샤브샤브 (이치니산)</p>
+                                        <div class="flex gap-2 text-sm mt-1 justify-start md:justify-end">
+                                            <a href="https://www.google.com/maps/search/?api=1&query=Ichini-san+Tenmonkan" target="_blank" class="text-blue-500 hover:underline">📍 구글 지도</a>
+                                            <a href="https://www.google.com/search?q=Ichini-san+Kagoshima+reservation" target="_blank" class="text-amber-600 font-bold hover:underline">🔗 예약 검색</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 3 -->
+                    <div class="relative z-10 mb-12 w-full md:w-1/2 md:ml-auto md:pl-8 timeline-content">
+                        <div class="bg-white text-gray-800 p-6 rounded-xl shadow-xl border-l-8 border-amber-500 relative">
+                            <div class="absolute -left-3 top-6 bg-amber-500 text-white font-bold rounded-full w-8 h-8 flex items-center justify-center border-4 border-white md:hidden">3</div>
+                            <div class="absolute -left-12 top-6 bg-amber-500 text-white font-bold rounded-full w-10 h-10 items-center justify-center border-4 border-gray-900 hidden md:flex">3</div>
+                            
+                            <h3 class="text-2xl font-bold text-amber-600 mb-2">1월 26일 (월): 가고시마 ➔ 나가사키</h3>
+                            <p class="text-sm font-semibold text-gray-400 mb-4 border-b pb-2">대이동과 마지막 야경</p>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <span class="text-xl mr-3">♨️</span>
+                                    <div>
+                                        <span class="font-bold block text-sm text-gray-500">08:00 - 11:30</span>
+                                        <p><strong>오전:</strong> 호텔 조식 및 시내 산책</p>
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Shiroyama+Observatory" target="_blank" class="text-sm text-blue-500 hover:underline">📍 시로야마 전망대 지도</a>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start bg-amber-50 p-3 rounded-lg">
+                                    <span class="text-2xl mr-3">🚅</span>
+                                    <div class="w-full">
+                                        <div class="flex justify-between">
+                                            <span class="font-bold text-sm text-amber-800">13:48 - 16:40</span>
+                                            <a href="https://kyushurailpass.jrkyushu.co.jp/reserve/TopPage" target="_blank" class="text-xs bg-amber-600 text-white px-2 py-1 rounded hover:bg-amber-700">🔗 기차 예약(패스소지자)</a>
+                                        </div>
+                                        <p class="font-bold">이동: 가고시마중앙 ➔ 나가사키</p>
+                                        <p class="text-xs text-gray-600 mt-1">
+                                            💡 <strong>환승 주의:</strong><br>
+                                            1. 가고시마중앙 ➔ <strong>신토스(Shin-Tosu)역</strong> 하차<br>
+                                            2. 신토스역 환승 ➔ 릴레이 카모메<br>
+                                            3. 다케오온센역 환승 ➔ 니시큐슈 신칸센<br>
+                                            * 신토스역 환승 시간을 반드시 체크하세요.
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start">
+                                    <span class="text-xl mr-3">🍜</span>
+                                    <div>
+                                        <span class="font-bold block text-sm text-gray-500">18:00 - 19:30</span>
+                                        <p><strong>저녁:</strong> 나가사키 짬뽕 (시카이로)</p>
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Shikairou+Nagasaki" target="_blank" class="text-sm text-blue-500 hover:underline">📍 구글 지도</a>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <span class="text-xl mr-3">🌃</span>
+                                    <div>
+                                        <span class="font-bold block text-sm text-gray-500">20:00 - 21:00</span>
+                                        <p><strong>야경:</strong> 이나사야마 전망대</p>
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Mount+Inasa+Observatory" target="_blank" class="text-sm text-blue-500 hover:underline">📍 구글 지도</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 4 -->
+                    <div class="relative z-10 w-full md:w-1/2 md:pr-8 timeline-content md:ml-0 md:mr-auto md:text-right">
+                        <div class="bg-white text-gray-800 p-6 rounded-xl shadow-xl border-r-8 md:border-r-8 md:border-l-0 border-l-8 border-gray-500 relative">
+                            <div class="absolute -left-3 top-6 bg-gray-500 text-white font-bold rounded-full w-8 h-8 flex items-center justify-center border-4 border-white md:hidden">4</div>
+                            <div class="absolute -right-12 top-6 bg-gray-500 text-white font-bold rounded-full w-10 h-10 items-center justify-center border-4 border-gray-900 hidden md:flex">4</div>
+                            
+                            <h3 class="text-2xl font-bold text-gray-600 mb-2">1월 27일 (화): 귀국</h3>
+                            <p class="text-sm font-semibold text-gray-400 mb-4 border-b pb-2">안전하게 공항으로</p>
+                            
+                            <div class="space-y-4 md:flex md:flex-col md:items-end">
+                                <div class="flex items-start md:flex-row-reverse bg-gray-100 p-3 rounded-lg w-full">
+                                    <span class="text-xl mr-3 md:mr-0 md:ml-3">🚌</span>
+                                    <div class="w-full text-left md:text-right">
+                                        <span class="font-bold block text-sm text-gray-500">07:25 출발 (권장)</span>
+                                        <p><strong>이동:</strong> 나가사키역 앞 교통센터 ➔ 공항</p>
+                                        <a href="https://www.google.com/maps/search/?api=1&query=Nagasaki+Station+Bus+Terminal" target="_blank" class="text-sm text-blue-500 hover:underline">📍 승차 장소 지도</a>
+                                        <p class="text-xs text-red-500 mt-1 font-bold">⚠️ 출근 시간 교통 체증 주의! 7시 30분 이전 탑승 필수.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Tips Section -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 text-center">여행 전문가의 핵심 체크포인트</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                    <h4 class="font-bold text-blue-800 mb-2">🎫 JR 패스 예약</h4>
+                    <p class="text-sm text-blue-700 mb-3">전규슈 레일패스 3일권을 미리 구매하세요.</p>
+                    <a href="https://www.jrkyushu.co.jp/english/railpass/mobile/" target="_blank" class="block w-full text-center bg-blue-600 text-white py-2 rounded hover:bg-blue-700 font-bold">패스 안내 및 예약</a>
+                </div>
+                <div class="bg-amber-50 p-6 rounded-lg border border-amber-200">
+                    <h4 class="font-bold text-amber-800 mb-2">📱 필수 어플리케이션</h4>
+                    <p class="text-sm text-amber-700 mb-3">택시 호출은 'GO' 또는 'DiDi'. 길찾기는 구글 맵.</p>
+                    <div class="flex gap-2">
+                        <a href="https://play.google.com/store/apps/details?id=com.dena.automotive.taxibell" target="_blank" class="flex-1 text-center bg-amber-500 text-white py-2 rounded hover:bg-amber-600 text-xs font-bold">GO (안드로이드)</a>
+                    </div>
+                </div>
+                <div class="bg-teal-50 p-6 rounded-lg border border-teal-200">
+                    <h4 class="font-bold text-teal-800 mb-2">⏰ 공항 이동 시간</h4>
+                    <p class="text-sm text-teal-700">27일 아침은 혼잡합니다. 늦어도 7시 25분 버스를 타세요.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white p-8 text-center mt-12">
+        <p class="opacity-70 text-sm">Design based on "Kyushu 3-Night 4-Day Itinerary" | Colors inspired by "Energetic & Playful" Palette</p>
+    </footer>
+
+</body>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

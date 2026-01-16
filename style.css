@@ -1,0 +1,39 @@
+/* Custom Font Application */
+body { font-family: 'Noto Sans KR', sans-serif; }
+
+/* Chart Container Customization */
+.chart-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 350px;
+    max-height: 400px;
+}
+
+/* Timeline Custom Styles */
+.timeline-line {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 100%;
+    background-color: #E5E7EB;
+    z-index: 0;
+}
+
+@media (max-width: 768px) {
+    .timeline-line { left: 20px; }
+    .timeline-content { margin-left: 40px; }
+}
+
+/* Link Hover Effects */
+a.link-hover {
+    transition: all 0.2s;
+    border-bottom: 1px dashed currentColor;
+}
+a.link-hover:hover {
+    color: #2563EB;
+    border-bottom: 1px solid #2563EB;
+}
